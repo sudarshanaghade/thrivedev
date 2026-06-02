@@ -1,0 +1,19 @@
+{
+  "name": "thrivedev",
+  "version": "0.0.0",
+  "description": "CLI installer for thrivedev Claude plugin skill packages.",
+  "bin": {
+    "thrivedev": "./bin/cli.js"
+  },
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude",
+    "plugin",
+    "thrivedev",
+    "cli"
+  ],
+  "license": "MIT"
+}
